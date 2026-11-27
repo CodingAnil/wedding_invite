@@ -196,6 +196,7 @@ export default function FooterSection() {
       />
 
       <Reveal className="relative z-10 flex w-full max-w-xl flex-col items-center lg:max-w-3xl">
+        {/* Old Anil & Bhavna monogram mask — kept for reference
         <div
           role="img"
           aria-label={weddingData.couple.monogramAlt}
@@ -211,6 +212,19 @@ export default function FooterSection() {
             maskSize: "contain",
           }}
         />
+        */}
+        <div className="text-center text-maroon" aria-label={weddingData.couple.monogramAlt}>
+          <p className="font-script text-5xl leading-none sm:text-6xl">
+            A<span className="mx-1 text-gold-deep">♥</span>M
+          </p>
+          <p className="mt-3 font-display text-lg tracking-[0.22em] uppercase sm:text-xl">
+            {weddingData.couple.groom}
+          </p>
+          <p className="mt-1 font-script text-xl leading-none text-gold-deep">with</p>
+          <p className="mt-1 font-display text-lg tracking-[0.22em] uppercase sm:text-xl">
+            {weddingData.couple.bride}
+          </p>
+        </div>
         <FloralDivider className="mt-5" />
         <p className="mt-6 max-w-sm whitespace-pre-line font-serif text-xl italic leading-relaxed text-maroon sm:max-w-md sm:text-2xl lg:max-w-xl lg:text-3xl">
           {weddingData.closing.line}

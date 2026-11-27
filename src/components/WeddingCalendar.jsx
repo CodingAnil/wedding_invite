@@ -93,7 +93,7 @@ export default function WeddingCalendar() {
                       className={classes}
                       aria-haspopup="dialog"
                       aria-expanded={sheetOpen}
-                      aria-label="13 November 2026, dinner and reception"
+                      aria-label="12 December 2026, dinner"
                       onClick={() => setSheetOpen(true)}
                     >
                       <Heart
@@ -133,17 +133,17 @@ export default function WeddingCalendar() {
           <div className="flex flex-1 flex-col items-center">
             <Heart className="mark-glow fill-maroon text-maroon" size={16} aria-hidden="true" />
             <p className="mt-2 font-display text-xs tracking-[0.18em] text-gold-deep uppercase">
-              {calendar.marks[12].caption}
+              {calendar.marks[8].caption}
             </p>
-            <p className="font-serif text-2xl text-maroon">{calendar.marks[12].label}</p>
+            <p className="font-serif text-2xl text-maroon">{calendar.marks[8].label}</p>
           </div>
           <div className="w-px bg-gold/40" />
           <div className="flex flex-1 flex-col items-center">
             <Heart className="mark-glow fill-maroon text-maroon" size={16} aria-hidden="true" />
             <p className="mt-2 font-display text-xs tracking-[0.18em] text-gold-deep uppercase">
-              {calendar.marks[13].caption}
+              {calendar.marks[12].caption}
             </p>
-            <p className="font-serif text-2xl text-maroon">{calendar.marks[13].label}</p>
+            <p className="font-serif text-2xl text-maroon">{calendar.marks[12].label}</p>
           </div>
         </div>
       </Reveal>

@@ -52,6 +52,7 @@ export default function WeddingIntro() {
               relation={groomFamily.relation}
               father={groomFamily.father}
               mother={groomFamily.mother}
+              place={groomFamily.place}
             />
           </div>
         </StaggerItem>

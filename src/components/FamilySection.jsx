@@ -14,7 +14,7 @@ export default function FamilySection() {
               {family.withLove}
             </p>
             <p className="mt-3 font-script text-[clamp(2.4rem,10vw,3.75rem)] leading-tight text-maroon">
-              All Godara Family
+              {family.familyName}
             </p>
             <FloralDivider className="mx-auto mt-8" />
           </StaggerItem>

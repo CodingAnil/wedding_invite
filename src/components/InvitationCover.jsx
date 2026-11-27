@@ -329,14 +329,30 @@ export default function InvitationCover({ opening, reduced, onOpen }) {
               {weddingData.blessing}
             </motion.p>
 
+            {/* Old Anil & Bhavna monogram image — kept for reference
             <motion.img
               src={weddingData.couple.monogram}
               alt={weddingData.couple.monogramAlt}
               className="absolute top-[13%] left-1/2 h-[min(7rem,14svh)] w-auto -translate-x-1/2 object-contain [@media(max-height:500px)]:top-[4.25rem] [@media(max-height:500px)]:h-10 lg:top-[16%] lg:h-14"
+            />
+            */}
+            <motion.div
+              className="absolute top-[11%] left-1/2 w-[min(80%,16rem)] -translate-x-1/2 text-center text-gold-light [@media(max-height:500px)]:top-[3.5rem] lg:top-[12%]"
               initial={quiet ? false : { opacity: 0, scale: 0.88 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: quiet ? 0 : 0.48, duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-            />
+            >
+              <p className="font-script text-[clamp(2.4rem,8vw,3.4rem)] leading-none lg:text-4xl">
+                A<span className="mx-1 text-blush">♥</span>M
+              </p>
+              <p className="mt-2 font-display text-[clamp(0.95rem,3.2vw,1.2rem)] tracking-[0.22em] uppercase">
+                {weddingData.couple.groom}
+              </p>
+              <p className="mt-0.5 font-script text-base leading-none text-gold-light/90">with</p>
+              <p className="mt-0.5 font-display text-[clamp(0.95rem,3.2vw,1.2rem)] tracking-[0.22em] uppercase">
+                {weddingData.couple.bride}
+              </p>
+            </motion.div>
 
             <motion.button
               ref={buttonRef}

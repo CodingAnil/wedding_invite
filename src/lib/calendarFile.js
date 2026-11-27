@@ -29,7 +29,7 @@ export function buildIcs(event) {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Anil and Bhavna//Wedding Invitation//EN",
+    "PRODID:-//Ajay and Manjit//Wedding Invitation//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
@@ -65,7 +65,7 @@ export function downloadCalendarFile(event) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "anil-bhavna-wedding.ics";
+    link.download = "ajay-manjit-wedding.ics";
     link.rel = "noopener";
     document.body.appendChild(link);
     link.click();
